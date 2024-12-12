@@ -1,4 +1,5 @@
 ![mixxx-midi-clock_0](https://github.com/user-attachments/assets/ea2e3c7b-adbc-4019-9bb0-fe0569306ea9)
+Instructions for building a Mixxx MIDI Clock Arduino prototype. Building this does not require any specialized knowledge of electronics. There is no soldering involved. Components are placed onto a breadboard and wired using jumper cables. Headers on the Arduino board make it possible to connect wires without soldering. It might be helpful to watch a quick [introduction to breadboards](https://youtu.be/mE33WpRWrXs?si=rtnEu-G61RgG2xpU) before starting.
 
 # Components
 ![mixxx-midi-clock_1](https://github.com/user-attachments/assets/f0249d75-d68a-4003-83fc-562c92e7b13d)
