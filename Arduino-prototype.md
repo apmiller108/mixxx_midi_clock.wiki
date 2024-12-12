@@ -4,11 +4,11 @@ These are the instructions for building a Mixxx MIDI Clock Arduino prototype. Bu
 # Components
 ![mixxx-midi-clock_1-components](https://github.com/user-attachments/assets/86524d32-d9a4-4896-8348-972e1a87f551)
 
-1. Arduino Leonardo
+1. An Arduino Leonardo
 2. A breadboard
 3. A 5 pin DIN socket
 4. A rotary encoder
-5. [128x64 pixels OLED screen](https://www.amazon.com/gp/product/B0D2RMQQHR) (IC2 interface) 
+5. A [128x64 pixels OLED screen](https://www.amazon.com/gp/product/B0D2RMQQHR) (IC2 interface) 
 
 # Build Steps
 ![mixxx-midi-clock_2](https://github.com/user-attachments/assets/b034081a-6ec1-4fe0-8c6b-2713c40c12a0)
