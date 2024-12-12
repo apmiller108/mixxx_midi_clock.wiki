@@ -1,5 +1,9 @@
 ![mixxx-midi-clock_0](https://github.com/user-attachments/assets/ea2e3c7b-adbc-4019-9bb0-fe0569306ea9)
+
+# Components
 ![mixxx-midi-clock_1](https://github.com/user-attachments/assets/f0249d75-d68a-4003-83fc-562c92e7b13d)
+
+# Build Steps
 ![mixxx-midi-clock_2](https://github.com/user-attachments/assets/b034081a-6ec1-4fe0-8c6b-2713c40c12a0)
 ![mixxx-midi-clock_3](https://github.com/user-attachments/assets/b97caa9a-1b6b-4860-8398-a5c63f39d088)
 ![mixxx-midi-clock_4](https://github.com/user-attachments/assets/6270097f-5b8a-4563-b836-28ec1ccc61c8)
