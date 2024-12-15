@@ -34,17 +34,19 @@ You can put them anywhere you want. They can be moved later. For the LEDs, I cho
 ## Connect the power rails
 ![mixxx-midi-clock_3](https://github.com/user-attachments/assets/b97caa9a-1b6b-4860-8398-a5c63f39d088)
 
-1. Connect the 5v pin on the Arduino to the positive rail on the breadboard
+1. Connect the 5 volt power pin on the Arduino to the positive rail on the breadboard
 2. Connect the ground (`GND`) on the Arduino to the negative rail.
 
 ## Connect the 5 pin DIN socket
 ![mixxx-midi-clock_4](https://github.com/user-attachments/assets/6270097f-5b8a-4563-b836-28ec1ccc61c8)
 
-See also https://learn.sparkfun.com/tutorials/midi-tutorial/hardware--electronic-implementation
+This is the MIDI output jack.
 
 1. Connect the socket's center pin (pin 2) to the ground rail.
 2. Connect the pin to the immediate right of the center pin on the socket (pin 5) to digital pin 1 (tx).
 3. Connect the pin to the immediate left of the center pin (pin 4) on the socket to the positive power rail. Place a 220 Ohm resistor on this connection.
+
+See also https://learn.sparkfun.com/tutorials/midi-tutorial/hardware--electronic-implementation
 
 ## Connect the rotary encoder
 ![mixxx-midi-clock_5](https://github.com/user-attachments/assets/b8dd5b79-c004-40c2-8309-ed9f006dce92)
