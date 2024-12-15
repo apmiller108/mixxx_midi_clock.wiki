@@ -4,11 +4,19 @@ These are the instructions for building a Mixxx MIDI Clock Arduino prototype. Bu
 # Components
 ![mixxx-midi-clock_1-components](https://github.com/user-attachments/assets/86524d32-d9a4-4896-8348-972e1a87f551)
 
-1. An Arduino Leonardo
-2. A breadboard
-3. A 5 pin DIN socket
-4. A rotary encoder
-5. A [128x64 pixels OLED screen](https://www.amazon.com/gp/product/B0D2RMQQHR) (IC2 interface) 
+These components are easy to find on the web, but I've included links to the ones that I used for this project.
+
+1. An [Arduino Leonardo (with headers)](https://store-usa.arduino.cc/products/arduino-leonardo-with-headers)
+2. A [breadboard](https://www.amazon.com/dp/B08115P2T4)
+3. A [5 pin DIN socket](https://www.amazon.com/dp/B07NY6Z2N7)
+4. A [rotary encoder](https://www.amazon.com/dp/B07T3672VK)
+5. A [128x64 pixels OLED screen](https://www.amazon.com/gp/product/B0D2RMQQHR) (IC2 interface)
+6. A bunch of [jumper wires](https://www.amazon.com/dp/B01ERP6WL4) of varying colors and lengths.
+7. 3 [10k Ohm resistors](https://www.amazon.com/dp/B01ERP6WL4)
+8. 5 [220 Ohm resistors](https://www.amazon.com/dp/B01ERP6WL4)
+9. 2 [buttons](https://www.amazon.com/dp/B01ERP6WL4)
+10. 4 [LEDs](https://www.amazon.com/dp/B01ERP6WL4) of any color
+11. A [3 prong switch](https://www.sparkfun.com/products/102)
 
 # Build Steps
 ![mixxx-midi-clock_2](https://github.com/user-attachments/assets/b034081a-6ec1-4fe0-8c6b-2713c40c12a0)
