@@ -3,6 +3,11 @@
 These are the instructions for building a Mixxx MIDI Clock Arduino prototype. 
 **Building this does not require any specialized knowledge of electronics**. There is no soldering involved. Components are placed onto a breadboard and wired using jumper cables. Headers on the Arduino board make it possible to connect wires without soldering. It might be helpful to watch a quick [introduction to breadboards](https://youtu.be/mE33WpRWrXs?si=rtnEu-G61RgG2xpU) before starting.
 
+For the wiring in the pictures below, I'm trying to be consistent with my color coordinating.
+1. Red for 5 volt connections
+2. Black and Green for ground
+3. Blue, Yellow, Orange and White for connections to the Arduino's digital pins.
+
 # Components
 ![mixxx-midi-clock_1-components](https://github.com/user-attachments/assets/86524d32-d9a4-4896-8348-972e1a87f551)
 
@@ -24,13 +29,22 @@ These components are easy to find on the web, but I've included links to the one
 ## Place components onto the breadboard. 
 ![mixxx-midi-clock_2](https://github.com/user-attachments/assets/b034081a-6ec1-4fe0-8c6b-2713c40c12a0)
 
-You can put theme anywhere you want. They can be moved later. For the LEDs, I chose green to represent beat 1 and blue for the remaining 3. The important thing is that no component's pins share a column with another component. If this is your first time using a breadboard, there are many primers online.
+You can put them anywhere you want. They can be moved later. For the LEDs, I chose green to represent beat 1 and blue for the remaining 3. The important thing is that no component's pins share a column with another component. If this is your first time using a breadboard, there are many primers online.
 
 ## Connect the power rails
 ![mixxx-midi-clock_3](https://github.com/user-attachments/assets/b97caa9a-1b6b-4860-8398-a5c63f39d088)
 
+1. Connect the 5v pin on the Arduino to the positive rail on the breadboard
+2. Connect the ground (`GND`) on the Arduino to the negative rail.
+
 ## Connect the 5 pin DIN socket
 ![mixxx-midi-clock_4](https://github.com/user-attachments/assets/6270097f-5b8a-4563-b836-28ec1ccc61c8)
+
+See also https://learn.sparkfun.com/tutorials/midi-tutorial/hardware--electronic-implementation
+
+1. Connect the socket's center pin (pin 2) to the ground rail.
+2. Connect the pin to the immediate right of the center pin on the socket (pin 5) to digital pin 1 (tx).
+3. Connect the pin to the immediate left of the center pin (pin 4) on the socket to the positive power rail. Place a 220 Ohm resistor on this connection.
 
 ## Connect the rotary encoder
 ![mixxx-midi-clock_5](https://github.com/user-attachments/assets/b8dd5b79-c004-40c2-8309-ed9f006dce92)
