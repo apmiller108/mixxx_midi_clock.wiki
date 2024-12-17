@@ -37,17 +37,17 @@ You can put them anywhere you want. They can be moved later. For the LEDs, I cho
 ## Connect the power rails
 ![mixxx-midi-clock_3](https://github.com/user-attachments/assets/b97caa9a-1b6b-4860-8398-a5c63f39d088)
 
-1. Connect the 5 volt power pin on the Arduino to the positive rail on the breadboard
-2. Connect the ground (`GND`) on the Arduino to the negative rail.
+1. Connect the 5 volt power pin on the Arduino to the positive rail on the breadboard (red wire).
+2. Connect the ground (`GND`) on the Arduino to the negative rail (black wire).
 
 ## Connect the 5 pin DIN socket
 ![mixxx-midi-clock_4](https://github.com/user-attachments/assets/6270097f-5b8a-4563-b836-28ec1ccc61c8)
 
 This is the MIDI output jack.
 
-1. Connect the socket's center pin (pin 2) to the ground rail.
-2. Connect the pin to the immediate right of the center pin on the socket (pin 5) to digital pin 1 (tx).
-3. Connect the pin to the immediate left of the center pin (pin 4) on the socket to the positive power rail. Place a 220 Ohm resistor on this connection.
+1. Connect the socket's center pin (pin 2) to the ground rail (black wire)
+2. Connect the pin to the immediate right of the center pin on the socket (pin 5) to digital pin 1 (tx) (blue wire)
+3. Connect the pin to the immediate left of the center pin (pin 4) on the socket to the positive power rail. Place a 220 Ohm resistor on this connection (red wire)
 
 See also https://learn.sparkfun.com/tutorials/midi-tutorial/hardware--electronic-implementation
 
@@ -56,11 +56,11 @@ See also https://learn.sparkfun.com/tutorials/midi-tutorial/hardware--electronic
 
 This component has 5 pins to connect. 
 
-1. Connect the GND pin on the encoder to the breadboard's negative rail.
-2. Connect the 5V supply pin on the encoder to the breadboard's positive rail.
-3. Connect the SW (push button switch) pin on the encoder to digital pin 5 on the Leonardo.
-4. Connect the DT pin on the encoder to digital pin 9 on the Leonardo.
-5. Connect the CLK pin on the encoder to digital pin 8 on the Leonardo.
+1. Connect the GND pin on the encoder to the breadboard's negative rail (black wire).
+2. Connect the 5V supply pin on the encoder to the breadboard's positive rail (red wire).
+3. Connect the SW (push button switch) pin on the encoder to digital pin 5 on the Leonardo (blue wire).
+4. Connect the DT pin on the encoder to digital pin 9 on the Leonardo (blue wire).
+5. Connect the CLK pin on the encoder to digital pin 8 on the Leonardo (white wire).
 
 ## Connect the stop button
 
@@ -68,22 +68,33 @@ This component has 5 pins to connect.
 
 A button typically has two pins. The buttons in this prototype look like they have four pins. In actuality, the pins on the top and bottom left are connected; and the pins on the top and bottom right are connected. They are designed this way in order to fit nicely over the breadboard's center channel.
 
-1. Connect one button pin to digital pin 4
-2. Connect the other button pin to the breadboard's positive rail
-3. Connect column that goes to pin 4 to a 10k ohm resistor. Connect the other end of the resistor to the breadboard's negative rail. This configuration is called a [pull down resistor](https://docs.arduino.cc/built-in-examples/digital/Button/).
+1. Connect one button pin to digital pin 4 (blue wire)
+2. Connect the other button pin to the breadboard's positive rail (red sire)
+3. Connect column that goes to pin 4 to a 10k ohm resistor. Connect the other end of the resistor to the breadboard's negative rail (green wire). This configuration is called a [pull down resistor](https://docs.arduino.cc/built-in-examples/digital/Button/).
 
 ## Connect the play/pause button
 ![mixxx-midi-clock_7](https://github.com/user-attachments/assets/be9306e4-0c08-4d3c-8120-3aeda7e5acac)
 
-1. Connect one button pin to digital pin 7
-2. Connect the other button pin to the breadboard's positive rail
-3. Connect column that goes to pin 7 to a 10k ohm resistor. Connect the other end of the resistor to the breadboard's negative rail. This configuration is called a [pull down resistor](https://docs.arduino.cc/built-in-examples/digital/Button/).
+1. Connect one button pin to digital pin 7 (blue wire).
+2. Connect the other button pin to the breadboard's positive rail (red wire).
+3. Connect column that goes to pin 7 to a 10k ohm resistor. Connect the other end of the resistor to the breadboard's negative rail (green wire). This configuration is called a [pull down resistor](https://docs.arduino.cc/built-in-examples/digital/Button/).
 
 ## Connect the clock mode switch
 ![mixxx-midi-clock_8](https://github.com/user-attachments/assets/9044a11d-3214-47fd-8da6-c09c8db32516)
 
+1. Connect the center pin on the switch to digital pin 6 on the Leonardo (blue wire).
+2. Connect one side to the negative rail (green wire).
+3. Connect the other side to the positive rail (red wire).
+
 ## Connect the OLED screen
 ![mixxx-midi-clock_9](https://github.com/user-attachments/assets/91be52b6-679b-4d18-9529-3a1eac7263e7)
+
+1. Connect the GND pin on the OLED module to the negative rail (black wire).
+2. Connect the VCC pin on the OLED module to the positive rail (red wire).
+3. Connect the SCL pin to the OLED module to the SCL pin on the Leonardo (blue wire).
+4. Connect the SDA pin on the OLED module to the SDA pin on the Leonardo (white wire).
+
+Note that the Leonardo's SCL and SDA pins are the same as digital pins 2 and 3. They are broken out as SCL and SDA for convenience I guess; but this means that in this design, pins 2 and 3 appear unused even though they are in fact used via SCL and SDA.
 
 ## Connect each of the LEDs
 ![mixxx-midi-clock_10](https://github.com/user-attachments/assets/64c4754c-6c6a-479f-9dcc-5403ce318866)
