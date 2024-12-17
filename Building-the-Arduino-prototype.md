@@ -16,7 +16,7 @@ These components are easy to find on the web, but I've included links to the one
 1. An [Arduino Leonardo (with headers)](https://store-usa.arduino.cc/products/arduino-leonardo-with-headers)
 2. A [breadboard](https://www.amazon.com/dp/B08115P2T4)
 3. A [5 pin DIN socket](https://www.amazon.com/dp/B07NY6Z2N7)
-4. A [rotary encoder](https://www.amazon.com/dp/B07T3672VK)
+4. A [rotary encoder](https://www.amazon.com/dp/B07T3672VK) with a built-in push button.
 5. A [128x64 pixels OLED screen](https://www.amazon.com/gp/product/B0D2RMQQHR) (IC2 interface)
 6. A bunch of [jumper wires](https://www.amazon.com/dp/B01ERP6WL4) of varying colors and lengths.
 7. 3 [10k Ohm resistors](https://www.amazon.com/dp/B01ERP6WL4)
@@ -26,6 +26,9 @@ These components are easy to find on the web, but I've included links to the one
 11. A [3 prong switch](https://www.sparkfun.com/products/102)
 
 # Build Steps
+
+It's worth becoming familiar with the Leonardo's [pinout](https://docs.arduino.cc/hardware/leonardo/) before proceeding.
+
 ## Place components onto the breadboard. 
 ![mixxx-midi-clock_2](https://github.com/user-attachments/assets/b034081a-6ec1-4fe0-8c6b-2713c40c12a0)
 
@@ -51,9 +54,19 @@ See also https://learn.sparkfun.com/tutorials/midi-tutorial/hardware--electronic
 ## Connect the rotary encoder
 ![mixxx-midi-clock_5](https://github.com/user-attachments/assets/b8dd5b79-c004-40c2-8309-ed9f006dce92)
 
+This component has 5 pins to connect. 
+
+1. Connect the GND pin on the encoder to the breadboard's negative rail.
+2. Connect the 5V supply pin on the encoder to the breadboard's positive rail.
+3. Connect the SW (push button switch) pin on the encoder to digital pin 5 on the Leonardo.
+4. Connect the DT pin on the encoder to digital pin 9 on the Leonardo.
+5. Connect the CLK pin on the encoder to digital pin 8 on the Leonardo.
+
 ## Connect the stop button
 
 ![mixxx-midi-clock_6](https://github.com/user-attachments/assets/f90c967f-5f2e-4af0-8a83-f5e56365e8cf)
+
+A button has two pins. The buttons in this prototype look like they have four pins. In actuality, the pins on the top and bottom left are connected; and the pins on the top and bottom right are connected.
 
 ## Connect the play/pause button
 ![mixxx-midi-clock_7](https://github.com/user-attachments/assets/be9306e4-0c08-4d3c-8120-3aeda7e5acac)
