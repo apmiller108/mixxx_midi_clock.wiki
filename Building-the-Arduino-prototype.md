@@ -66,10 +66,18 @@ This component has 5 pins to connect.
 
 ![mixxx-midi-clock_6](https://github.com/user-attachments/assets/f90c967f-5f2e-4af0-8a83-f5e56365e8cf)
 
-A button has two pins. The buttons in this prototype look like they have four pins. In actuality, the pins on the top and bottom left are connected; and the pins on the top and bottom right are connected.
+A button typically has two pins. The buttons in this prototype look like they have four pins. In actuality, the pins on the top and bottom left are connected; and the pins on the top and bottom right are connected. They are designed this way in order to fit nicely over the breadboard's center channel.
+
+1. Connect one button pin to digital pin 4
+2. Connect the other button pin to the breadboard's positive rail
+3. Connect column that goes to pin 4 to a 10k ohm resistor. Connect the other end of the resistor to the breadboard's negative rail. This configuration is called a [pull down resistor](https://docs.arduino.cc/built-in-examples/digital/Button/).
 
 ## Connect the play/pause button
 ![mixxx-midi-clock_7](https://github.com/user-attachments/assets/be9306e4-0c08-4d3c-8120-3aeda7e5acac)
+
+1. Connect one button pin to digital pin 7
+2. Connect the other button pin to the breadboard's positive rail
+3. Connect column that goes to pin 7 to a 10k ohm resistor. Connect the other end of the resistor to the breadboard's negative rail. This configuration is called a [pull down resistor](https://docs.arduino.cc/built-in-examples/digital/Button/).
 
 ## Connect the clock mode switch
 ![mixxx-midi-clock_8](https://github.com/user-attachments/assets/9044a11d-3214-47fd-8da6-c09c8db32516)
