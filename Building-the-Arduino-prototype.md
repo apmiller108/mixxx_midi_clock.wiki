@@ -119,4 +119,6 @@ LEDs have a short leg. This is the cathode leg and it connects to the negative r
 ## Done
 ![mixxx-midi-clock_12](https://github.com/user-attachments/assets/b225ce9d-617b-45b1-8f70-8000480ae189)
 
-Double check everything. Connect it to your computer's USB port and upload the code via the Arudino IDE.
+Double check everything. Connect it to your computer's USB port and upload the code via the Arudino IDE and have fun!
+
+Note that this build is prototype, but it will work just fine. If you like it, consider building a more permanent version with soldered components and a custom enclosure.
