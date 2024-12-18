@@ -3,8 +3,8 @@
 These are the instructions for building a Mixxx MIDI Clock Arduino prototype. 
 **Building this does not require any specialized knowledge of electronics**. There is no soldering involved. Components are placed onto a breadboard and wired using jumper cables. Headers on the Arduino board make it possible to connect wires without soldering. It might be helpful to watch a quick [introduction to breadboards](https://youtu.be/mE33WpRWrXs?si=rtnEu-G61RgG2xpU) before starting.
 
-For the wiring in the pictures below, I'm trying to be consistent with my color coordinating.
-1. Red for 5 volt connections
+For the wiring in the pictures below, I'm trying to be consistent with my color coordinating, but I didn't have that many jumper wires. Generally, the colors are:
+1. Red for 5 volt +
 2. Black and Green for ground
 3. Blue, Yellow, Orange and White for connections to the Arduino's digital pins.
 
@@ -32,7 +32,7 @@ It's worth becoming familiar with the Leonardo's [pinout](https://docs.arduino.c
 ## Place components onto the breadboard. 
 ![mixxx-midi-clock_2](https://github.com/user-attachments/assets/b034081a-6ec1-4fe0-8c6b-2713c40c12a0)
 
-You can put them anywhere you want. They can be moved later. For the LEDs, I chose green to represent beat 1 and blue for the remaining 3. The important thing is that no component's pins share a column with another component. If this is your first time using a breadboard, there are many primers online.
+You can put them anywhere you want. They can be moved later. For the LEDs, I chose green to represent beat 1 and blue for the remaining 3. The important thing is that no component's pins share a column with another component. If this is your first time using a breadboard, there are many primers online. Spending a few minutes learning about breadboard first is worth it.
 
 ## Connect the power rails
 ![mixxx-midi-clock_3](https://github.com/user-attachments/assets/b97caa9a-1b6b-4860-8398-a5c63f39d088)
@@ -54,7 +54,9 @@ See also https://learn.sparkfun.com/tutorials/midi-tutorial/hardware--electronic
 ## Connect the rotary encoder
 ![mixxx-midi-clock_5](https://github.com/user-attachments/assets/b8dd5b79-c004-40c2-8309-ed9f006dce92)
 
-This component has 5 pins to connect. 
+This component is used to temporarily speed up or slow down the clock in order to make small corrections to the beat alignment as needed (like a jog wheel on a deck). Generally, once the beat it matched the first time, there isn't a need to touch it again.
+
+This component has 5 pins to connect: 
 
 1. Connect the GND pin on the encoder to the breadboard's negative rail (black wire).
 2. Connect the 5V supply pin on the encoder to the breadboard's positive rail (red wire).
@@ -94,16 +96,25 @@ A button typically has two pins. The buttons in this prototype look like they ha
 3. Connect the SCL pin to the OLED module to the SCL pin on the Leonardo (blue wire).
 4. Connect the SDA pin on the OLED module to the SDA pin on the Leonardo (white wire).
 
-Note that the Leonardo's SCL and SDA pins are the same as digital pins 2 and 3. They are broken out as SCL and SDA for convenience I guess; but this means that in this design, pins 2 and 3 appear unused even though they are in fact used via SCL and SDA.
+Note that the Leonardo's SCL and SDA pins are the same as digital pins 2 and 3. They are broken out as SCL and SDA pins for convenience I guess; but this means that in this project, pins 2 and 3 appear unused even though they are in fact used via the SCL and SDA pins.
 
 ## Connect each of the LEDs
 ![mixxx-midi-clock_10](https://github.com/user-attachments/assets/64c4754c-6c6a-479f-9dcc-5403ce318866)
 ![mixxx-midi-clock_11](https://github.com/user-attachments/assets/1fbb8d3d-403e-4913-af4e-9fc1fb13b6d0)
 
+You can choose any color LEDs for this project. What I have chosen is the following:
+
 1. Beat one LED (green pictured)
 2. Beat two LED
 3. Beat three LED
 4. Beat four LED
+
+LEDs have a short leg. This is the cathode leg and it connects to the negative rail on the breadboard. The longer leg connects to the digital pins on the Leonardo via a 220 Ohm resistor: 
+
+- Beat one LED connects to digital pin 13
+- Beat two LED connects to digital pin 12
+- Beat three LED connects to digital pin 11
+- Beat four LED connects to digital pin 10
 
 ## Done
 ![mixxx-midi-clock_12](https://github.com/user-attachments/assets/b225ce9d-617b-45b1-8f70-8000480ae189)
