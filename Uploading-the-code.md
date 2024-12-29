@@ -13,12 +13,12 @@ Connect the Arduino with USB to your computer. Find which port it is using.
 3. Mac: WIP/Help Wanted.
 
 # Upload the code
-Open a shell prompt and navigate to the directory where the hex file was downloaded. Press the reset button on the Arudino. This will put it into bootloader mode for a few seconds.
-
-While the Arudino is in bootloader mode, run the following command:
+1. Open a shell prompt and navigate to the directory where the hex file was downloaded. 
+2. Press the reset button on the Arudino. This will put it into bootloader mode for a few seconds.
+3. While the Arudino is in bootloader mode, run the following command. Substitute the word `PORT` with the port found in the previous step.
 
 ```sh
-avrdude -c avr109 -P /dev/ttyACM0 -b 57600 -p atmega32u4 -D -U flash:w:mixxx_midi_clock.ino.hex:i
+avrdude -c avr109 -P PORT -b 57600 -p atmega32u4 -D -U flash:w:mixxx_midi_clock.ino.hex:i
 ```
 
 It should look something like this:
